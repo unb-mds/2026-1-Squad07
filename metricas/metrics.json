@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T10:21:09+00:00",
+  "generated_at": "2026-11-22T10:43:06+00:00",
   "repository": "unb-mds/2026-1-Squad07",
   "issues_per_week": [
     {
@@ -90,7 +90,7 @@
     },
     {
       "range": "21-50",
-      "count": 198
+      "count": 199
     },
     {
       "range": "51-100",
@@ -319,6 +319,12 @@
     },
     {
       "week": "2026-W45",
+      "coauthors": 0,
+      "count": 0,
+      "details": []
+    },
+    {
+      "week": "2026-W46",
       "coauthors": 0,
       "count": 0,
       "details": []
@@ -1098,7 +1104,7 @@
     {
       "day": 6,
       "hour": 10,
-      "count": 1
+      "count": 2
     },
     {
       "day": 6,
@@ -1185,7 +1191,7 @@
     {
       "username": "github-actions[bot]",
       "name": "github-actions[bot]",
-      "commits": 66
+      "commits": 67
     },
     {
       "username": "Pedrop06",
@@ -1355,7 +1361,7 @@
       "prs_opened": 0,
       "prs_reviewed": 0,
       "prs_merged": 0,
-      "commits": 66
+      "commits": 67
     },
     {
       "username": "valexim",
@@ -2110,8 +2116,8 @@
       "name": "github-actions[bot]",
       "issues": 0,
       "pull_requests": 0,
-      "commits": 65,
-      "total": 65
+      "commits": 66,
+      "total": 66
     },
     {
       "username": "pedrolrm",
